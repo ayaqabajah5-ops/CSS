@@ -1,0 +1,127 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  background:#f0f4ff; 
+  color: #1f2937;
+  direction: rtl;
+  text-align: right;
+}
+
+
+nav{
+  background-color: #ffffff;
+  border: 1px #e5e7eb;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+}
+
+nav a{
+  color: #1f2937;
+  text-decoration: none;
+  padding: 6px 10px;
+  margin-left: 6px;
+  display: inline-block;
+}
+
+nav a:hover{
+  color: #3b82f6; /* يصير الزر الي للرابط أزرق لما يمرق الماوس من عنده */
+}
+
+nav hr{
+  border: none;
+  border-top: 1px #e5e7eb;
+  margin-top: 10px;
+}
+
+
+h2,h3{
+  color: #4f46e5;
+  margin: 8px 0;
+}
+
+
+p{
+  line-height: 1.8;
+  margin: 10px 0;
+}
+
+
+button {
+  background-color: #3b82f6; 
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer; /*المؤشر بيصير على شكل ايد لما يمرق من عند الزر */
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #2563eb; /* نفس الي قبلها انو يصير ازرق تمام؟؟*/
+}
+
+
+.s,.e{
+  width: 220px;
+  padding: 8px;
+  margin: 6px 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background-color: #ffffff;
+}
+
+input:focus { /* الفكرة انو لما اضغط على الحقل الي بدي اكتب فيه يعطي زي لون للمستخدم يبينله انو بكتب بهاد المكان*/
+  outline: none;
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79,70,229,0.12);
+}
+
+
+fieldset {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 8px;
+  background-color: #ffffff;
+}
+
+fieldset label{
+    display: inline-block;
+    margin: 4px 0;
+}
+
+legend {
+  padding: 0 6px;
+  color: #4f46e5;
+  font-weight: bold;
+}
+
+
+a { /* هاي للي برا ال nav*/
+  color: #4f46e5;
+}
+a:hover {
+  color: #3b82f6;
+}
+
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+
+
+
+
+
+
